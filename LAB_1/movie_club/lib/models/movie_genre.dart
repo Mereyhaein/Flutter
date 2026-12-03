@@ -21,6 +21,4 @@ enum MovieGenre {
     MovieGenre.documentary => scheme.primaryContainer,
   };
 
-  // Временно — одна картинка для всех жанров, пока не добавлены свои
-  String get imageAsset => 'assets/images/placeholder.jpg';
 }

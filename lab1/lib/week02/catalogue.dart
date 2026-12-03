@@ -33,8 +33,7 @@ class Library {
   }
 
   // Level 4: every title
-  List<String> get titles =>
-      items.map((item) => item.title).toList();
+  List<String> get titles => items.map((item) => item.title).toList();
 
   // Level 4: books published after 2010
   List<Book> get booksAfter2010 =>
@@ -51,13 +50,12 @@ class Library {
 
   // Author name -> number of books
   Map<String, int> get booksPerAuthor => {
-        for (final book in items.whereType<Book>())
-          book.author.name:
-              items
-                  .whereType<Book>()
-                  .where((b) => b.author.name == book.author.name)
-                  .length,
-      };
+    for (final book in items.whereType<Book>())
+      book.author.name: items
+          .whereType<Book>()
+          .where((b) => b.author.name == book.author.name)
+          .length,
+  };
 
   // Distinct author names
   Set<String> get authorNames =>
@@ -69,11 +67,10 @@ class Library {
 
   // One display list built as a single literal
   List<String> get displayList => [
-        'CATALOGUE',
-        for (final book in items.whereType<Book>())
-          '${book.title} (${book.year})',
-        ...authorNames,
-        if (items.whereType<Book>().any((book) => book.pages == 0))
-          '(incomplete data)',
-      ];
+    'CATALOGUE',
+    for (final book in items.whereType<Book>()) '${book.title} (${book.year})',
+    ...authorNames,
+    if (items.whereType<Book>().any((book) => book.pages == 0))
+      '(incomplete data)',
+  ];
 }

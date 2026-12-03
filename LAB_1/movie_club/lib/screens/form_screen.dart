@@ -30,9 +30,9 @@ class _FormScreenState extends State<FormScreen> {
   String? _description;
   bool _saving = false;
   bool _savedSuccessfully =
-      false; // R30: чтобы Save не спрашивал "Discard changes?"
+      false; 
 
-  // R30: значения на момент открытия формы, для сравнения "dirty"
+  
   late final String _initialTitle;
   late final String _initialVenue;
   late final String _initialLimit;
@@ -150,7 +150,7 @@ class _FormScreenState extends State<FormScreen> {
       return;
     }
 
-    // R34: дата/время в будущем обязательны для нового элемента (не зависит от isOnline)
+    
     if (_editing == null && _combined.isBefore(DateTime.now())) {
       ScaffoldMessenger.of(context).showSnackBar(
         const SnackBar(content: Text('Date and time must be in the future')),
@@ -175,7 +175,7 @@ class _FormScreenState extends State<FormScreen> {
     );
 
     _savedSuccessfully =
-        true; // R30: разрешаем pop без вопроса "Discard changes?"
+        true; 
     Navigator.pop(context, result);
   }
 

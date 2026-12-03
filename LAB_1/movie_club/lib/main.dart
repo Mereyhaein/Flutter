@@ -28,6 +28,7 @@ class _MyAppState extends State<MyApp> {
       initialRoute: Routes.shell,
       onGenerateRoute: onGenerateRoute,
       onUnknownRoute: onUnknownRoute,
+      debugShowCheckedModeBanner: false,
       routes: {
         Routes.shell: (_) =>
             AppShell(themeMode: _themeMode, onThemeModeChanged: _setThemeMode),

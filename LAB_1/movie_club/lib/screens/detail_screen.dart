@@ -55,7 +55,6 @@ class _DetailScreenState extends State<DetailScreen> {
   Future<void> _toggleAttendance() async {
     final myName = widget.args.profile.name;
 
-    // R15: пустое имя профиля -> SnackBar с переключением на таб профиля
     if (myName.isEmpty) {
       ScaffoldMessenger.of(context).showSnackBar(
         SnackBar(

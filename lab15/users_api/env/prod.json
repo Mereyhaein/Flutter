@@ -1,0 +1,6 @@
+
+{
+  "API_HOST": "jsonplaceholder.typicode.com",
+  "ENV": "prod",
+  "USE_FAKES": "false"
+}

@@ -2,10 +2,7 @@ class Author {
   final String name;
   final String? country;
 
-  const Author({
-    required this.name,
-    this.country,
-  });
+  const Author({required this.name, this.country});
 
   @override
   String toString() {
@@ -35,10 +32,7 @@ abstract class LibraryItem {
   final String title;
   final int year;
 
-  const LibraryItem({
-    required this.title,
-    required this.year,
-  });
+  const LibraryItem({required this.title, required this.year});
 
   String describe();
 
@@ -131,10 +125,7 @@ class Ghost implements LibraryItem {
   @override
   final int year;
 
-  const Ghost({
-    required this.title,
-    required this.year,
-  });
+  const Ghost({required this.title, required this.year});
 
   @override
   String describe() {

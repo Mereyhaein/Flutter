@@ -5,7 +5,7 @@ const List<Map<String, dynamic>> rawBooks = [
     'pages': 464,
     'author': 'Martin',
     'country': 'USA',
-    'genre': 'craft'
+    'genre': 'craft',
   },
   {
     'title': 'The Pragmatic Programmer',
@@ -13,7 +13,7 @@ const List<Map<String, dynamic>> rawBooks = [
     'pages': 352,
     'author': 'Hunt',
     'country': 'USA',
-    'genre': 'craft'
+    'genre': 'craft',
   },
   {
     'title': 'Refactoring',
@@ -22,14 +22,14 @@ const List<Map<String, dynamic>> rawBooks = [
     'author': 'Fowler',
     'country': 'UK',
     'genre': 'craft',
-    'description': 'Improving the design of existing code'
+    'description': 'Improving the design of existing code',
   },
   {
     'title': 'Design Patterns',
     'year': 1994,
     'pages': 395,
     'author': 'Gamma',
-    'genre': 'theory'
+    'genre': 'theory',
   },
   {
     'title': 'Domain-Driven Design',
@@ -37,11 +37,7 @@ const List<Map<String, dynamic>> rawBooks = [
     'pages': 560,
     'author': 'Evans',
     'country': 'USA',
-    'genre': 'theory'
+    'genre': 'theory',
   },
-  {
-    'title': 'Broken Record',
-    'year': 2021,
-    'author': 'Unknown'
-  },
+  {'title': 'Broken Record', 'year': 2021, 'author': 'Unknown'},
 ];

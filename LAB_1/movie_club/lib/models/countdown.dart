@@ -29,9 +29,4 @@ class Ended extends Countdown {
   const Ended();
 }
 
-// Используй так в UI:
-// String describe(Countdown c) => switch (c) {
-//   Upcoming(remaining: var r) => 'Starts in ${r.inMinutes} min',
-//   Started(elapsed: var e) => 'Started ${e.inMinutes} min ago',
-//   Ended() => 'Ended',
-// };
+

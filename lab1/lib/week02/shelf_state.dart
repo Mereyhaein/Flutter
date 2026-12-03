@@ -35,8 +35,5 @@ String describe(ShelfState state) {
       ? 0.0
       : books.fold<int>(0, (sum, book) => sum + book.pages) / books.length;
 
-  return (
-    count: count,
-    avgPages: avgPages,
-  );
+  return (count: count, avgPages: avgPages);
 }
