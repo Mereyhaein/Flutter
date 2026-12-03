@@ -128,3 +128,38 @@ Wi-Fi without internet timing: Not tested yet.
 DevTools screenshots: Not captured yet.
 
 The earlier curl connection problems are separate from the required Flutter application network tests.
+
+## Level 4 — Live Coding
+
+Warm-up 1:
+- Shared counter with Provider
+- Two screens
+- Counter value shared successfully
+- Screenshot captured
+
+Warm-up 2:
+- Fake Repository
+- Loading, Error, Empty and Data states implemented
+- Error and Retry displayed
+- Screenshot captured
+
+Warm-up 3:
+- Registration form with Name and Email
+- Validation functions implemented
+- Unit and Widget Tests added
+- Form launched in Chrome
+- Test result: [add actual result]
+
+Timing:
+- Warm-up 1: [actual minutes]
+- Warm-up 2: [actual minutes]
+- Warm-up 3: [actual minutes]
+- Warm-up 2 second attempt: pending
+
+## Level 5 — Interview Stories
+
+1. Bug: SharedPreferencesAsync test failure
+2. Design decision: Repository Pattern and Provider
+3. Improvement: Create FakeRepository earlier
+
+Story presentation: pending
